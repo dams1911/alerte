@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "note": "Mis à jour automatiquement deux fois par semaine. items = lidars annoncés (avec date de fin), frequent = endroits où un lidar est souvent placé.",
  "items": [
   {
@@ -718,7 +718,8 @@
    "zone": "Liège",
    "seen": [
     "2025-06",
-    "2025-07"
+    "2025-07",
+    "2026-04"
    ]
   },
   {
@@ -1113,6 +1114,58 @@
    "zone": "Wallonie picarde",
    "seen": [
     "2026-11"
+   ]
+  },
+  {
+   "id": "lg-condroz",
+   "street": "Route du Condroz",
+   "commune": "Liège",
+   "near": "entrée du golf du Sart-Tilman",
+   "lat": null,
+   "lon": null,
+   "max": 70,
+   "zone": "Liège",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "lg-robermont",
+   "street": "Rue de Robermont",
+   "commune": "Liège",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2026-05"
+   ]
+  },
+  {
+   "id": "lg-borguet-chenee",
+   "street": "Quai Henri Borguet",
+   "commune": "Chênée",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2026-06"
+   ]
+  },
+  {
+   "id": "lg-flemalle-ramet",
+   "street": "Chaussée de Ramet",
+   "commune": "Flémalle",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2025-01"
    ]
   }
  ]
