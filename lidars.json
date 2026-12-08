@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "note": "Mis à jour automatiquement deux fois par semaine. items = lidars annoncés (avec date de fin), frequent = endroits où un lidar est souvent placé.",
  "items": [
   {
@@ -599,6 +599,7 @@
    "max": 30,
    "zone": "Liège",
    "seen": [
+    "2024-12",
     "2026-09"
    ]
   },
@@ -1166,6 +1167,45 @@
    "zone": "Liège",
    "seen": [
     "2025-01"
+   ]
+  },
+  {
+   "id": "lg-merlot-bressoux",
+   "street": "Avenue Joseph Merlot",
+   "commune": "Bressoux",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 30,
+   "zone": "Liège",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "lg-douai",
+   "street": "Boulevard de Douai",
+   "commune": "Liège",
+   "near": "boulevard de l'Automobile",
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "lg-jean-de-wilde",
+   "street": "Boulevard Jean de Wilde",
+   "commune": "Liège",
+   "near": "Sainte-Walburge",
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2025-11"
    ]
   }
  ]
