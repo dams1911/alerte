@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "note": "Mis à jour automatiquement deux fois par semaine. items = lidars annoncés (avec date de fin), frequent = endroits où un lidar est souvent placé.",
  "items": [
   {
@@ -41,8 +41,10 @@
    "max": 0,
    "zone": "Bruxelles",
    "seen": [
+    "2024-12",
     "2025-09",
     "2025-10",
+    "2025-12",
     "2026-01"
    ]
   },
@@ -242,6 +244,7 @@
    "max": 0,
    "zone": "Bruxelles",
    "seen": [
+    "2024-12",
     "2025-10"
    ]
   },
@@ -427,7 +430,7 @@
    "near": null,
    "lat": null,
    "lon": null,
-   "max": 0,
+   "max": 70,
    "zone": "Liège",
    "seen": [
     "2025-10"
@@ -761,6 +764,7 @@
    "zone": "Liège",
    "seen": [
     "2025-01",
+    "2025-05",
     "2026-05"
    ]
   },
@@ -1153,6 +1157,7 @@
    "max": 50,
    "zone": "Liège",
    "seen": [
+    "2024-12",
     "2025-01"
    ]
   },
@@ -1206,6 +1211,359 @@
    "zone": "Liège",
    "seen": [
     "2026-12"
+   ]
+  },
+  {
+   "id": "bxl-marius-renard",
+   "street": "Avenue Marius Renard",
+   "commune": "Anderlecht",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-gatti-de-gamond",
+   "street": "Rue Gatti de Gamond",
+   "commune": "Uccle",
+   "near": "avenue du Globe",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12",
+    "2026-01"
+   ]
+  },
+  {
+   "id": "bxl-laerbeek",
+   "street": "Avenue du Laerbeek",
+   "commune": "Jette",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-vilvorde-docks",
+   "street": "Avenue de Vilvorde",
+   "commune": "Bruxelles",
+   "near": "Docks Bruxsel",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-paul-devigne",
+   "street": "Rue Paul Devigne",
+   "commune": "Schaerbeek",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-brand-whitlock",
+   "street": "Boulevard Brand Whitlock",
+   "commune": "Woluwe-Saint-Lambert",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-willebroeck-kanal",
+   "street": "Quai de Willebroeck",
+   "commune": "Bruxelles",
+   "near": "Kanal",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-van-haelen",
+   "street": "Boulevard Guillaume Van Haelen",
+   "commune": "Forest",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-poplimont",
+   "street": "Avenue Démosthène Poplimont",
+   "commune": "Ganshoren",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-colonel-bourg",
+   "street": "Rue Colonel Bourg",
+   "commune": "Schaerbeek",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-pecheries",
+   "street": "Rue des Pêcheries",
+   "commune": "Auderghem",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-saint-job",
+   "street": "Chaussée de Saint-Job",
+   "commune": "Uccle",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "bxl-allee-verte",
+   "street": "Allée Verte",
+   "commune": "Bruxelles",
+   "near": "bassin Vergote",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2024-12"
+   ]
+  },
+  {
+   "id": "bxl-henri-deleers",
+   "street": "Rue Henri Deleers",
+   "commune": "Anderlecht",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2024-12"
+   ]
+  },
+  {
+   "id": "bxl-masui",
+   "street": "Rue Masui",
+   "commune": "Schaerbeek",
+   "near": "Athénée Royal Alfred Verwée",
+   "lat": null,
+   "lon": null,
+   "max": 30,
+   "zone": "Bruxelles",
+   "seen": [
+    "2024-12"
+   ]
+  },
+  {
+   "id": "bxl-smet-de-naeyer",
+   "street": "Boulevard de Smet de Naeyer",
+   "commune": "Jette",
+   "near": "cimetière de Jette",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2024-12"
+   ]
+  },
+  {
+   "id": "bxl-alsemberg-uccle",
+   "street": "Chaussée d'Alsemberg",
+   "commune": "Uccle",
+   "near": "entre les arrêts Xavier de Bue et Bens",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2024-12"
+   ]
+  },
+  {
+   "id": "bxl-deux-tours",
+   "street": "Rue des Deux Tours",
+   "commune": "Saint-Josse-ten-Noode",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2026-01"
+   ]
+  },
+  {
+   "id": "bxl-machtens",
+   "street": "Boulevard Edmond Machtens",
+   "commune": "Molenbeek-Saint-Jean",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2026-01"
+   ]
+  },
+  {
+   "id": "bxl-croix-de-guerre",
+   "street": "Avenue des Croix de Guerre",
+   "commune": "Bruxelles",
+   "near": "Neder-Over-Heembeek",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2026-01"
+   ]
+  },
+  {
+   "id": "bxl-neerstalle",
+   "street": "Chaussée de Neerstalle",
+   "commune": "Forest",
+   "near": "parc du Bempt",
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Bruxelles",
+   "seen": [
+    "2026-01"
+   ]
+  },
+  {
+   "id": "wapi-hollain-tournai",
+   "street": "Rue de Tournai",
+   "commune": "Hollain, Brunehaut",
+   "near": "n° 181, magasin Leonidas",
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Wallonie picarde",
+   "seen": [
+    "2025-12"
+   ]
+  },
+  {
+   "id": "wapi-escanaffles-pont-haye",
+   "street": "Rue du Pont à l'Haye",
+   "commune": "Escanaffles, Celles",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 0,
+   "zone": "Wallonie picarde",
+   "seen": [
+    "2026-09"
+   ]
+  },
+  {
+   "id": "wapi-froyennes-lannoy",
+   "street": "Chaussée de Lannoy",
+   "commune": "Froyennes, Tournai",
+   "near": "école Saint-Eloi",
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Wallonie picarde",
+   "seen": [
+    "2025-06",
+    "2026-05"
+   ]
+  },
+  {
+   "id": "lg-barge-sclessin",
+   "street": "Rue de la Barge",
+   "commune": "Liège",
+   "near": "Sclessin",
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2025-06"
+   ]
+  },
+  {
+   "id": "lg-flemalle-france",
+   "street": "Route de France",
+   "commune": "Flémalle",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "seen": [
+    "2025-11"
+   ]
+  },
+  {
+   "id": "lg-flemalle-ramioul",
+   "street": "Chaussée de Ramioul",
+   "commune": "Flémalle",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 30,
+   "zone": "Liège",
+   "seen": [
+    "2025-10"
    ]
   }
  ]
