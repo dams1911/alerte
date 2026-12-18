@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "note": "Mis à jour automatiquement deux fois par semaine. items = lidars annoncés (avec date de fin), frequent = endroits où un lidar est souvent placé.",
  "items": [
   {
@@ -12,8 +12,21 @@
    "max": 50,
    "zone": "Liège",
    "from": "2026-12-09",
-   "until": "2026-12-21",
+   "until": "2026-12-16",
    "source": "https://www.todayinliege.be/lidar-sur-le-boulevard-kleyer-a-cointe/"
+  },
+  {
+   "id": "lg-2026-12-16-froidmont",
+   "street": "Boulevard de Froidmont",
+   "commune": "Liège",
+   "near": null,
+   "lat": null,
+   "lon": null,
+   "max": 50,
+   "zone": "Liège",
+   "from": "2026-12-16",
+   "until": "2026-12-28",
+   "source": "https://policeliege.be/pdf/travaux.pdf"
   }
  ],
  "frequent": [
@@ -765,7 +778,8 @@
    "seen": [
     "2025-01",
     "2025-05",
-    "2026-05"
+    "2026-05",
+    "2026-12"
    ]
   },
   {
